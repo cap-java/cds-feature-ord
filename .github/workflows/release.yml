@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   release:
-    uses: cap-java/.github/.github/workflows/release.yml@12a7a770623ee5fd0b22a0a8e28d2bf133e26fb2 #main
+    uses: cap-java/.github/.github/workflows/release.yml@12a7a770623ee5fd0b22a0a8e28d2bf133e26fb2 #PR #41, change to main once PR is merged
     with:
       java-version: '21'
       maven-version: '3.9.16'
